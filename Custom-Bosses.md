@@ -1,0 +1,1 @@
+This feature is not yet available, as the Boss System has not been made yet. However it will be possible to register bosses with the boss system, after scripting its AI to work with Barricades and more.

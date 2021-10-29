@@ -1,0 +1,27 @@
+### For Frequently Asked Questions regarding installation, bugs, and errors, see the [FAQ Thread on the Workshop Page](http://steamcommunity.com/workshop/filedetails/discussion/675138912/357288572118639985/).
+
+**Q:** Why can't I enter creative mode?
+
+**A:** In order to enter creative mode you must be in a waiting stance. This means a game cannot currently be happening and in the bottom center should say waiting.
+***
+**Q:** How do I load a config?
+
+**A:** Either type **/load** or click on the gear on the menu and click **Load Config**
+***
+**Q:** My config errors when uploading to the workshop!
+
+**A:** Make sure you followed the instructions clearly! Your config**.txt** needs to be config**.lua**.
+***
+**Q:** It says that there is no Navmesh! How do I fix this?
+
+**A:** To generate a navmesh, go to Creative Mode and look at a walkable place, then open the console and type **nav_mark_walkable** then **nav_generate**.
+***
+**Q:** It says that there are no spawns set! What's happening?
+
+**A:** The most probable cause is that there is no config loaded. See **How do I load a config?** on how to load a config.
+***
+**Q:** Why isn't anything in the spawnlist while in creative mode?
+
+**A:** Delete **spawnlist.txt** in **C:\Program Files (x86)\Steam\SteamApps\common\Garry's Mod\garrysmod\data\nz** and let it regenerate next time you go into creative mode.
+***
+Want to suggest a question? Comment on [Octothorpe Obelus' profile](https://steamcommunity.com/profiles/ScriptnLua) with your question and I will add it here.

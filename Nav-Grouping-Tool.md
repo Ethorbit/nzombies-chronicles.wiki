@@ -1,0 +1,1 @@
+This tool is deprecated. Zombies can now respawn just fine with no help from Nav Groups. Don't use this tool. It will be removed soon.

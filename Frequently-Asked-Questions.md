@@ -28,8 +28,4 @@ Look up how to manually install fonts for your Operating System.
 
 **A:** The most probable cause is that there is no config loaded. See **How do I load a config?** on how to load a config.
 ***
-**Q:** Why isn't anything in the spawnlist while in creative mode?
-
-**A:** Delete **spawnlist.txt** in **C:\Program Files (x86)\Steam\SteamApps\common\Garry's Mod\garrysmod\data\nz** and let it regenerate next time you go into creative mode.
-***
-Want to suggest a question? Comment on [Octothorpe Obelus' profile](https://steamcommunity.com/profiles/ScriptnLua) with your question and I will add it here.
+Want to suggest a question? Comment on [Ethorbit's profile](https://steamcommunity.com/id/Ethorbit/) with your question and I will add it here.

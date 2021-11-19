@@ -1,5 +1,13 @@
 ### For Frequently Asked Questions regarding installation, bugs, and errors, see the [FAQ Thread on the Workshop Page](http://steamcommunity.com/workshop/filedetails/discussion/675138912/357288572118639985/).
 
+***
+**Q:** Why are my fonts placeholders?
+
+**A:** You are not on Windows so you need to manually install fonts. (For example on Arch Linux and Fedora you'd copy the .ttf files from the gamemode's resource/fonts directory to: `/usr/share/fonts/nzombies`). 
+
+Look up how to manually install fonts for your Operating System.
+***
+
 **Q:** Why can't I enter creative mode?
 
 **A:** In order to enter creative mode you must be in a waiting stance. This means a game cannot currently be happening and in the bottom center should say waiting.

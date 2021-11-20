@@ -45,4 +45,4 @@ This spawns your typical nazi zombies, there's nothing special about it.
 
 ![The Special Spawnpoint entity](http://i.imgur.com/xmoVRf9.png)
 
-The Special Spawner is what dogs, nova crawlers, bosses and Who's Who uses if you have not placed any of their respective spawners in the map. If you don't feel like placing many things then this is what you want combined with Normal Spawners.
+The Special Spawner is what dogs, nova crawlers, bosses and Who's Who use if you have not placed any of their respective spawners in the map. If you don't feel like placing many things then this is what you want combined with Normal Spawners.

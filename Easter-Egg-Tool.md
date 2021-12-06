@@ -23,5 +23,5 @@ You can test this in your browser, if it immediately downloads or looks like thi
 then it should work.
 
 #### Examples
-* Google Drive: http://docs.google.com/uc?export=open&id=\<id of url\>
+* Google Drive: http://docs.google.com/uc?export=open&id=\<id of url\> (Make sure to set proper visibility)
 * Your custom site: https://www.my-website.com/\<path to audio file\>

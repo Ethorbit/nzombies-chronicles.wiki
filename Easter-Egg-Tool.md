@@ -28,4 +28,3 @@ then it should work.
 
 ## Tips and Tricks
 - Songs are set in the [Map Settings tool](https://github.com/Zet0rz/nzombies/wiki/Map-Settings-Tool)
-- Some Soundcloud songs do not allow streaming - these will not work. The console will output if this is the case

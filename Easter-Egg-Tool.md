@@ -11,8 +11,21 @@ _An Easter Egg placed on a table._
 - Left Click: Place an Easter Egg Doll
 - Right Click: Remove the Easter Egg Doll you're looking at.
 
-### Tips and Tricks
+### Song URL
+There are not many links that are compatible with nZombies, so choosing the right one is important.
 
+The link needs to lead to an (actual) audio file, meaning streaming sites like YouTube and Soundcloud will **NOT** work.
+<br></br>
+You can test this in your browser, if it immediately downloads or looks like this:
+<br></br>
+![Example](https://i.imgur.com/q6pjp10.png)
+<br></br>
+then it should work.
+
+#### Examples
+* Google Drive: http://docs.google.com/uc?export=open&id=\<id of url\>
+* Your custom site: https://www.my-website.com/\<path to audio file\>
+
+### Tips and Tricks
 - Songs are set in the [Map Settings tool](https://github.com/Zet0rz/nzombies/wiki/Map-Settings-Tool)
-- Songs have to be __Soundcloud__ links
 - Some Soundcloud songs do not allow streaming - these will not work. The console will output if this is the case

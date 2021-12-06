@@ -25,6 +25,3 @@ then it should work.
 #### Examples
 * Google Drive: http://docs.google.com/uc?export=open&id=\<id of url\>
 * Your custom site: https://www.my-website.com/\<path to audio file\>
-
-## Tips and Tricks
-- Songs are set in the [Map Settings tool](https://github.com/Zet0rz/nzombies/wiki/Map-Settings-Tool)

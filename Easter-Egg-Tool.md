@@ -30,6 +30,8 @@ https://www.my-website.com/\<path to audio file\>
 Example: https://myzombies.org/eastereggs/song5.mp3
 
 ### Google Drive
+Right-click your uploaded file, copy URL and then format it like so:
+<br></br>
 ![Google Drive](https://i.imgur.com/lE5lO9W.png)
 <br></br>
 (Make sure to change link visibility to everybody)

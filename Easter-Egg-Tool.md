@@ -30,4 +30,4 @@ Example: https://myzombies.org/eastereggs/song5.mp3
 ### Google Drive
 ![Google Drive](https://i.imgur.com/lE5lO9W.png)
 <br></br>
-(Make sure to set proper visibility)
+(Make sure to change link visibility to everybody)

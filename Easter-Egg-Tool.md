@@ -24,6 +24,8 @@ then it should work.
 
 ### Your own website
 https://www.my-website.com/\<path to audio file\>
+<br></br>
+Example: https://myzombies.org/eastereggs/song5.mp3
 
 ### Google Drive
 ![Google Drive](https://i.imgur.com/lE5lO9W.png)

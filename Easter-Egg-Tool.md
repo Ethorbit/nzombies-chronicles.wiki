@@ -11,7 +11,7 @@ _An Easter Egg placed on a table._
 - Left Click: Place an Easter Egg Doll
 - Right Click: Remove the Easter Egg Doll you're looking at.
 
-## Song URL
+# Song URL
 There are not many urls that are compatible with nZombies, so choosing the right one is important.
 
 The url needs to lead to an (actual) audio file, meaning streaming sites like YouTube and Soundcloud will **NOT** work.
@@ -22,6 +22,10 @@ You can test this in your browser, if it immediately downloads or looks like thi
 <br></br>
 then it should work.
 
-#### Examples
-* Google Drive: http://docs.google.com/uc?export=open&id=\<id of url\> (Make sure to set proper visibility)
-* Your custom site: https://www.my-website.com/\<path to audio file\>
+### Your own website
+https://www.my-website.com/\<path to audio file\>
+
+### Google Drive
+![Google Drive](https://i.imgur.com/lE5lO9W.png)
+<br></br>
+(Make sure to set proper visibility)

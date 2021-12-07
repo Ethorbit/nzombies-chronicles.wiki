@@ -18,7 +18,9 @@ The url needs to lead to an (actual) audio file, meaning streaming sites like Yo
 <br></br>
 You can test this in your browser, if it immediately downloads or looks like this:
 <br></br>
+<br></br>
 ![Example](https://i.imgur.com/q6pjp10.png)
+<br></br>
 <br></br>
 then it should work.
 

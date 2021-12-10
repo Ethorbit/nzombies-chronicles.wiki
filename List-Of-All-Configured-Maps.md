@@ -1,16 +1,41 @@
-# As the Title Suggests
-To be kept in alphabetical order, all known maps that have config files on gamemode launch (either on workshop or included with the gamemode).
+# Included Map Configs
+___
+## FFGS
+* de_boohouse
+* de_leika
+* de_livehouse
+* de_mentalhospital_beta
+* de_russka
+* de_vegas_css
+* de_wanda
+* gm_e1m01_1
+* nz_blackbrook
+* nz_gilmancity
+* nz_ravine
+* nz_siege
+* nz_storm
+* nz_village
+* zs_lighthouse_v1
 
-_If you wish to add your own map to the list, please use this template line:_
-* [Name (map_name)](link)
+## Other 
+* gm_csgoaustria
+* nzc_infected_apartment_v1
+* nz_psycho_mansion_v1_new
+* ph_westerncity
+* ttt_condemned
 
-**Included Map Configs**
-* dod_u471_b2 - _In the works_
-* ttt_casino_b2 - _Included, work in progress_
-* ttt_kosovos - _Included, work in progress_
-* ttt_rooftops_2016_v1 - _In the works_
+## Call of Duty
+* gm_nuketown
+* nz_asylum
+* nz_der_riese
+* nz_tranzit
+* nz_kino_der_toten
+* nz_nacht_der_untoten
+* nz_shipment
+___
 
-**Maps/Map Configs that can be found via Workshop**
+# Maps/Map Configs that can be found via Workshop
+* [Blunto's Workshop page](https://steamcommunity.com/id/thatbluntoboi/myworkshopfiles/)
 * [The StratoCorp Incident (de_stratocorp)](http://steamcommunity.com/sharedfiles/filedetails/?id=756153328)
 * [Logan's Apartment (mu_future_apt)](http://steamcommunity.com/sharedfiles/filedetails/?id=728581793)
 * [Project Odin (zs_ravine)](http://steamcommunity.com/sharedfiles/filedetails/?id=705973013)
@@ -36,4 +61,4 @@ _If you wish to add your own map to the list, please use this template line:_
 * [Citadel (gm_citadel_v1)](http://steamcommunity.com/sharedfiles/filedetails/?id=748801618)
 * [Nzombies Militia Config (cs_militia)](https://steamcommunity.com/sharedfiles/filedetails/?id=1800694755)
 
--WIP- (Maps/Configs will be added over time)
+No more maps will be added to this list, search for the keywords "nZombies", "NZ", "NZC" and "Chronicles" for more maps.

@@ -62,6 +62,8 @@
 
 [List Of Maps](https://github.com/Ethorbit/nZombies-Chronicles/wiki/List-Of-All-Configured-Maps)
 
+[List Of Weapons](https://github.com/Ethorbit/nZombies-Chronicles/wiki/List-of-Weapons)
+
 ### Dev & Debug
 
 [Conflicts & Incompatibilities](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Finding-Conflicts-&-Known-Incompatibilities)

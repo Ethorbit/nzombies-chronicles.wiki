@@ -54,7 +54,6 @@ ___
 * [Metro Remastered (zs_subway_v8)](http://steamcommunity.com/sharedfiles/filedetails/?id=762054695)
 * [Nostalgia v2.0 (ttt_residentevil2se)](http://steamcommunity.com/sharedfiles/filedetails/?id=739839581)
 * [Reconstruction (ttt_stone_v2)](http://steamcommunity.com/sharedfiles/filedetails/?id=741124513)
-* [Fake Town (ttt_nuketown)](http://steamcommunity.com/sharedfiles/filedetails/?id=746795057)
 * [Citadel (gm_citadel_v1)](http://steamcommunity.com/sharedfiles/filedetails/?id=748801618)
 * [Nzombies Militia Config (cs_militia)](https://steamcommunity.com/sharedfiles/filedetails/?id=1800694755)
 

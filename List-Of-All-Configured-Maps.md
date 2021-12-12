@@ -1,4 +1,5 @@
 # Included Map Configs
+(Downloadable in the [releases](https://github.com/Ethorbit/nZombies-Chronicles/releases) tab)
 ___
 ## Call of Duty
 * gm_nuketown

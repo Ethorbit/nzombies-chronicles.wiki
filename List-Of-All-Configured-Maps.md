@@ -38,8 +38,6 @@ ___
 * [Blunto's Workshop page](https://steamcommunity.com/id/thatbluntoboi/myworkshopfiles/)
 * [The StratoCorp Incident (de_stratocorp)](http://steamcommunity.com/sharedfiles/filedetails/?id=756153328)
 * [Logan's Apartment (mu_future_apt)](http://steamcommunity.com/sharedfiles/filedetails/?id=728581793)
-* [Project Odin (zs_ravine)](http://steamcommunity.com/sharedfiles/filedetails/?id=705973013)
-* [Nervenheilanstalt(de_mentalhospital)](http://steamcommunity.com/sharedfiles/filedetails/?id=696386685)
 * [Nightmare (ttt_nightmarechurch)](http://steamcommunity.com/sharedfiles/filedetails/?id=697045154)
 * [Totraum (ttt_onesmallshamble)](http://steamcommunity.com/sharedfiles/filedetails/?id=698002190)
 * [Wasted (zs_filth)](http://steamcommunity.com/sharedfiles/filedetails/?id=750192032)

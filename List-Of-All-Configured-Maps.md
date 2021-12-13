@@ -26,6 +26,10 @@
 * nz_village
 * zs_lighthouse_v1
 
+## Holiday
+#### Christmas
+* gm_chrworkshop
+
 ## Other 
 * gm_csgoaustria
 * nzc_infected_apartment_v1

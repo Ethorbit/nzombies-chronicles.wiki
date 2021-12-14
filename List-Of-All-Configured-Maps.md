@@ -59,11 +59,4 @@ ___
 * [Citadel (gm_citadel_v1)](http://steamcommunity.com/sharedfiles/filedetails/?id=748801618)
 * [Nzombies Militia Config (cs_militia)](https://steamcommunity.com/sharedfiles/filedetails/?id=1800694755)
 
-Search for the keywords 
-* > nZombies 
-* > NZ 
-* > NZC
-* > NZ Chronicles 
-* > nZombies Chronicles
-
-on the Workshop for more maps.
+Search for "nZombies config" on the Workshop for more maps.

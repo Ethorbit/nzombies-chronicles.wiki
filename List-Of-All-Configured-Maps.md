@@ -1,5 +1,5 @@
 # Official Map Configs
-(Download in the [releases](https://github.com/Ethorbit/nZombies-Chronicles/releases) tab)
+(Download in the [releases](https://github.com/Ethorbit/nZombies-Chronicles/releases) section)
 ## Call of Duty
 * gm_nuketown
 * nz_asylum

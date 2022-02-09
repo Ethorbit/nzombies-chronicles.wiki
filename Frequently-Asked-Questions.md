@@ -3,9 +3,9 @@
 ***
 **Q:** Why do the weapons not work correctly?
 
-**A:** You're not using TFA Base weapons or you have the wrong TFA Base version (Only use the one shipped with the gamemode)
+**A:** You're not using TFA Base or TFA weapons.
 
-While there is technically code for stuff like FAS:2, support for those bases ended a long time ago and therefore you should avoid using them and just stick with TFA.
+While there is technically code for stuff like FAS:2, support for those bases ended a long time ago and therefore you should avoid using them and **just stick with TFA**.
 
 ***
 **Q:** Why are my fonts placeholders?

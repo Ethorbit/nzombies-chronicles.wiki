@@ -24,7 +24,7 @@ It should look like this:
 
 <br></br>
 ## Setting up the file inside /entities
-In nZombies, tools typically create and remove an entity that has its own settings. These save into configs.
+In nZombies, tools typically create and remove an entity that has its own settings. These save into configs (from a file you'll make later).
 
 Inside lua/entities, create the entity file. I've called mine `template_tool_entity.lua`
 <br></br>

@@ -23,7 +23,7 @@ It should look like this:
       * template_tool
 
 <br></br>
-# Setting up the files inside autorun
+# Setting up the file inside entities
 * ## The tool entity
 In nZombies, tools typically create and remove an entity that has its own settings. These save into configs.
 
@@ -59,6 +59,7 @@ function ENT:Initialize()
 end
 ```
 
+# Setting up the files inside template_tool
 * ## The tool files
 Inside the lua/template_tool add 3 files, (you can name them whatever, but the prefixes must stay)
    * `sh_cmenu.lua`
@@ -273,6 +274,7 @@ nzMapping:AddSaveModule("TemplateEntities", { -- This is what controls saving an
 })
 ```
 
+# Setting up the file inside autorun
 * ## The initialization file
 Because we are using a custom directory structure, our .lua files won't run automatically. We will create a file to do this for us.
 <br></br>

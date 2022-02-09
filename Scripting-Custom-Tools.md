@@ -6,11 +6,19 @@
    * `entities`
    * `template_tool`
 
+<br></br>
 # Setting up the files
-* ### The initialization file
+* ## The tool files
+Inside the lua/template_tool add 3 files, (you can name them whatever, but the prefixes must stay)
+   * `sh_cmenu.lua`
+   * `sh_tool.lua`
+   * `sv_save-load.lua`
+
+
+* ## The initialization file
 Inside the lua/autorun directory, create a tool initialization .lua file, I'll be placing mine here: `garrysmod/addons/custom-tools/lua/autorun/load_template_tool_files.lua`
 
-Add the initialization code inside (If you plan to use your own filenames, **MAKE SURE TO HAVE THEM MATCH HERE**):
+Add the initialization code inside (If you used your own filenames (which is recommended to avoid conflicts), **MAKE SURE TO HAVE THEM MATCH HERE**):
 ```lua
 -- Since this is a thirdparty addon, it loads inconsistently with nZombies
 -- We will use this file to run our tool files AFTER the gamemode loads

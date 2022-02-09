@@ -1,11 +1,11 @@
 ### For Frequently Asked Questions regarding installation, bugs, and errors, see the [FAQ Thread on the Workshop Page](http://steamcommunity.com/workshop/filedetails/discussion/675138912/357288572118639985/).
 
 ***
-**Q:** Why do the weapons not work correctly?
+**Q:** Why does the weapon stuff not work correctly?
 
 **A:** You're not using TFA Base or TFA weapons.
 
-While there is technically code for stuff like FAS:2, support for those bases ended a long time ago and therefore you should avoid using them and **just stick with TFA**.
+_While there is technically code for stuff like FAS:2, support for those bases ended a long time ago and therefore you should avoid using them and **just stick with TFA**._
 
 ***
 **Q:** Why are my fonts placeholders?

@@ -24,11 +24,49 @@ It should look like this:
 
 <br></br>
 # Setting up the files
+* ## The tool entity
+In nZombies, tools typically create and remove an entity that has its own settings. These save into configs.
+
+Inside lua/entities, create the entity file. I've called mine `template_tool_entity.lua`
+<br></br>
+Add this code inside:
+```lua
+AddCSLuaFile()
+
+-- This is our entity that our tool creates
+
+ENT.Type = "anim"
+ENT.PrintName = "Template Entity"
+ENT.Author = "YOU"
+ENT.Spawnable = false
+
+function ENT:SetupDataTables()
+    self:NetworkVar("Float", 1, "Scale")
+
+    if SERVER then
+        self:SetScale(1.0)
+    end
+end
+
+function ENT:Initialize()
+    if SERVER then
+        self:SetModel("models/Kleiner.mdl")
+        self:SetColor(Color(255, 255, 0))
+        self:PhysicsInit(SOLID_VPHYSICS)
+    end
+
+    self:SetModelScale(self:GetScale())
+end
+```
+
 * ## The tool files
 Inside the lua/template_tool add 3 files, (you can name them whatever, but the prefixes must stay)
    * `sh_cmenu.lua`
    * `sh_tool.lua`
    * `sv_save-load.lua`
+
+Inside sh_tool.lua, add the following custom tool code (which will allow people to create and remove an entity by left or right clicking):
+
 
 Inside sh_cmenu.lua, add the following context menu code (which will allow people to interact with your tool-created-entity by holding C and right-clicking it to, for example, modify settings):
 ```lua

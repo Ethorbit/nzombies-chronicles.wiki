@@ -222,11 +222,65 @@ properties.Add( "Template Entity Settings", {
 	end
 } )
 ```
+Inside sv_save-load.lua, add the following code that will make nZombies find all instances of our custom tool-created-entity and save or load them from configs:
+```lua
+-- This is where you create the config Saver, Loader and Entity creation functionality
+
+function nzMapping:TemplateEntity(data) -- This is both called when the config loads, and (usually) when the entity is created with the tool
+	local ent = data.entity or ents.Create("template_tool_entity")
+
+    -- Configure your entity here using the params
+	if data.pos then
+		ent:SetPos(data.pos)
+	end
+
+	if data.modelscale then
+		ent:SetScale(data.modelscale)
+	end
+
+	ent:Spawn()
+
+    if data.ply then -- The ply param may or may not exist, and it should only ever exist when called from where the tool calls us
+        -- This is what the user sees when they undo (like from pressing Z) the entity
+		undo.Create("Template Entity")
+			undo.SetPlayer( data.ply )
+			undo.AddEntity( ent )
+		undo.Finish()
+	end
+
+	return ent
+end
+
+nzMapping:AddSaveModule("TemplateEntities", { -- This is what controls saving and loading from configs, arguably the most important thing to get right. MAKE SURE TO TEST SAVE AND LOAD your entity in a config.
+	savefunc = function()
+		local template_entities = {}
+
+        -- Grabs all entities of our class and saves their properties into the config (our save module is isolated and won't conflict with other saved stuff, as long as the AddSaveModule key is unique)
+		for _,v in pairs(ents.FindByClass("template_tool_entity")) do
+			table.insert(template_entities, {
+                pos = v:GetPos(),
+                modelscale = v:GetScale()
+			})
+		end
+
+		return template_entities
+	end,
+	loadfunc = function(data) -- Called for all the TemplateEntities from a saved config file, and returns their data
+		for _,template_data in pairs(data) do
+			nzMapping:TemplateEntity(template_data)
+		end
+	end,
+	cleanents = {"template_tool_entity"},
+})
+```
 
 * ## The initialization file
+Because we are using a custom directory structure, our .lua files won't run automatically. We will create a file to do this for us.
+<br></br>
+<br></br>
 Inside the lua/autorun directory, create a tool initialization .lua file, I'll be placing mine here: `garrysmod/addons/custom-tools/lua/autorun/load_template_tool_files.lua`
 
-Add the initialization code inside (If you used your own filenames (which is recommended to avoid conflicts), **MAKE SURE TO HAVE THEM MATCH HERE**):
+Add the initialization code inside (If you used your own filenames (which is recommended to avoid conflicts), **MAKE SURE TO REPLACE INSIDE WITH YOUR'S**):
 ```lua
 -- Since this is a thirdparty addon, it loads inconsistently with nZombies
 -- We will use this file to run our tool files AFTER the gamemode loads
@@ -249,3 +303,9 @@ if CLIENT then
     end)
 end
 ```
+
+# Finished!
+You've just created your first custom tool with its own entity that has its own modifiable settings.
+<br></br>
+<br></br>
+Make sure to restart the game/server and open an empty config and test the save/loading to see if it works correctly - You **don't** want to create any configs until you know everything works.

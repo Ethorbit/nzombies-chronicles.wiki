@@ -93,7 +93,7 @@ nzTools:CreateTool("template_tool", {
 			data.ply = ply
 		end
 
-        nzMapping:TemplateEntity(data)
+                nzMapping:TemplateEntity(data)
 	end,
 	SecondaryAttack = function(wep, ply, tr, data) -- When user right-clicks with the tool, usually where you want to delete the entity.
 		if IsValid(tr.Entity) and tr.Entity:GetClass() == "template_tool_entity" then
@@ -122,7 +122,7 @@ nzTools:CreateTool("template_tool", {
     -- This is called from the tool menu and also from the C-menu panel (if you set one up).
 	interface = function(frame, data) 
         local valz = {}
-        -- Assign valz to data values 
+                -- Assign valz to data values 
 		valz["ModelScale"] = data.modelscale
 
 		local DProperties = vgui.Create( "DProperties", frame )
@@ -148,7 +148,7 @@ nzTools:CreateTool("template_tool", {
 		return DProperties	
 	end,
 
-    -- Default values, ALWAYS set one. Make sure it matches the data table's variable name, the one we assign our valz table's key to
+        -- Default values, ALWAYS set one. Make sure it matches the data table's variable name, the one we assign our valz table's key to
 	defaultdata = { 
 		modelscale = 1.0
 	}
@@ -165,18 +165,17 @@ properties.Add( "Template Entity Settings", {
 	Order = 9001,
 	PrependSpacer = true,
 	MenuIcon = "icon16/pencil.png",
-
 	Filter = function( self, ent, ply ) -- Return true to show this menu for the entity (For example, if you only have return true in this, every single entity will have this property menu)
 		
         if (!IsValid(ent) or !IsValid(ply)) then return false end -- Entity is not valid, we return now so our below checks don't trigger lua errors
-		if (ent:GetClass() != "template_tool_entity") then return false end -- Important, change the classname to your entity's class
+        if (ent:GetClass() != "template_tool_entity") then return false end -- Important, change the classname to your entity's class
 
         -- You almost always want this property to only exist in Creative Mode
-		if !nzRound:InState( ROUND_CREATE ) then return false end 
-		if (!ply:IsInCreative()) then return false end
+	if !nzRound:InState( ROUND_CREATE ) then return false end 
+	if (!ply:IsInCreative()) then return false end
 
-		return true
-        
+		return true 
+
 	end,
 
 	Action = function( self, ent ) -- When the user opens the context menu assigned to the entity (THIS RUNS CLIENTSIDE ONLY)

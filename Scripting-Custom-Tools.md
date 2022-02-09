@@ -276,7 +276,7 @@ nzMapping:AddSaveModule("TemplateEntities", { -- This is what controls saving an
 Because we are using a custom directory structure, our .lua files won't run automatically. We will create a file to do this for us.
 <br></br>
 <br></br>
-Inside the lua/autorun directory, create a tool initialization .lua file, I'll be placing mine here: `garrysmod/addons/custom-tools/lua/autorun/load_template_tool_files.lua`
+Inside the lua/autorun directory, create a tool initialization .lua file, I'll be calling mine: `load_template_tool_files.lua`
 
 Add the initialization code inside (If you used your own filenames (which is recommended to avoid conflicts), **MAKE SURE TO REPLACE INSIDE WITH YOUR'S**):
 ```lua

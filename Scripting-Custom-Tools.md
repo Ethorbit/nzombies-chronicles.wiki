@@ -5,7 +5,7 @@ This is all you need, read the comments in the files and adjust accordingly to f
 <br></br>
 <br></br>
 Proceed down below if you want to create everything manually.
-
+<br></br>
 # Setting up the directory structure
 * Create your addon directory, I will be placing mine here: `garrysmod/addons/custom-tools`
 * Create a `lua` directory inside
@@ -30,7 +30,7 @@ Inside the lua/template_tool add 3 files, (you can name them whatever, but the p
    * `sh_tool.lua`
    * `sv_save-load.lua`
 
-Inside sh_cmenu.lua, add the following clientside menu code:
+Inside sh_cmenu.lua, add the following context menu code (which will allow people to interact with your tool-created-entity by holding C and right-clicking it to, for example, modify settings):
 ```lua
 -- Creates a helpful option in the Context Menu when you right-click the entity, 
 -- which gives players a menu to continue editing it AFTER it has already been placed.

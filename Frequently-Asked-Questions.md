@@ -1,6 +1,13 @@
 ### For Frequently Asked Questions regarding installation, bugs, and errors, see the [FAQ Thread on the Workshop Page](http://steamcommunity.com/workshop/filedetails/discussion/675138912/357288572118639985/).
 
 ***
+**Q:** Why do the weapons not work correctly?
+
+**A:** You're not using TFA Base weapons or you have the wrong TFA Base version (Only use the one shipped with the gamemode)
+
+While there is technically code for stuff like FAS:2, support for those bases ended a long time ago and therefore you should avoid using them and just stick with TFA.
+
+***
 **Q:** Why are my fonts placeholders?
 
 **A:** You are not on Windows so you need to manually install fonts. (For example on Arch Linux and Fedora you'd copy the .ttf files from the gamemode's resource/fonts directory to: `/usr/share/fonts/nzombies`). 

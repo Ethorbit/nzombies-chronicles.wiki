@@ -72,6 +72,8 @@
 
 [Scripting Custom Perks](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Custom-Perks)
 
+[Scripting Custom Tools](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Scripting-Custom-Tools)
+
 [Scripting Custom Bosses](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Custom-Bosses)
 
 [Scripting Custom Zombies](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Custom-Zombies)

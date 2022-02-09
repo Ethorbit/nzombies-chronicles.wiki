@@ -1,4 +1,4 @@
-# Skip the tutorial and get straight to the action
+# Template Project
 Download the [template project](https://github.com/Ethorbit/nZombies-Tool-Addon-Template)
 <br></br>
 This is all you need, read the comments in the files and adjust accordingly to fit your custom tool needs. 

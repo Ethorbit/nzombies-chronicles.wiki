@@ -1,7 +1,6 @@
 This page contains guides on how to use the various nZombies-specific scripting features and entities. For quick reference and templates, see [Reference/Copy-paste Snippets](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets). For guide on how to setup the map script itself, see [Map Scripting](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting).
 
 ***
-
 # Table of Contents
 
 - [Item Carry System](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#item-carry-system)
@@ -12,6 +11,10 @@ This page contains guides on how to use the various nZombies-specific scripting 
 ***
 
 ## Item Carry System
+### Deprecated!
+Chronicles has added its own Workbench Item system written from scratch, available in the Creative Mode Menu. You can continue to script them yourselves if you're more comfortable with that, but it may or may not work anymore.
+<br></br>
+<br></br>
 
 The Item Carry System is the system that handles inventory, similar to objects found in many of the later Zombies Maps that are used for Easter Eggs. It enables you to create objects that act as an item, with icon, text, functions, and registration of items.
 
@@ -50,6 +53,11 @@ end
 ***
 
 ## Buildables
+
+### Deprecated!
+Chronicles has added Workbench & Buildables to the Creative Mode menu which was meant to deprecate all of this. It uses its own system written from scratch. You can continue to script them yourselves if you're more comfortable with that, but it may or may not work anymore.
+<br></br>
+<br></br>
 
 Buildables ties into the Item Carry System a lot, as each part is defined as a unique ItemCarry object (by ID). It is required to have created those ItemCarry objects as well, if you wish for the buildable to be possible to make.
 

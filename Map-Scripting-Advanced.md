@@ -3,10 +3,10 @@ This page contains guides on how to use the various nZombies-specific scripting 
 ***
 # Table of Contents
 
-- [Item Carry System](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#item-carry-system)
-- [Buildables](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#buildables)
-- [Step-based Easter Eggs](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#item-carry-system)
-- [Round](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#item-carry-system)
+- [Item Carry System](https://github.com/Ethorbit/nZombies-Chronicles/Map-Scripting-Advanced#item-carry-system)
+- [Buildables](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Map-Scripting-Advanced#buildables)
+- [Step-based Easter Eggs](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Map-Scripting-Advanced#item-carry-system)
+- [Round](https://github.com/https://github.com/Ethorbit/nZombies-Chronicles/Map-Scripting-Advanced#item-carry-system)
 
 ***
 

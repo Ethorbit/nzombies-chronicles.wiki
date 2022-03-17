@@ -1,1 +1,21 @@
-Test
+## FGD?
+What is an .fgd? 
+
+An fgd file is something you add to your Source SDK Hammer settings to give it more info about the entities it can place and what properties those entities can have. 
+
+nZombies not only has its own fgd file, but it also supports Zombie Survival's. 
+
+By adding the fgd files to your Hammer, you will be able to place NZ entities which can:
+* Change the round
+* Fire outputs from round events
+* Place zombie spawners
+
+And more!
+
+## Downloading the files
+You won't need to download nZombies' .fgd, because it's already shipped with the gamemode.
+
+The Zombie Survival's .fgd however, is here: 
+https://github.com/JetBoom/zombiesurvival/blob/master/gamemodes/zombiesurvival/zombiesurvival.fgd
+
+## Adding the files to Hammer

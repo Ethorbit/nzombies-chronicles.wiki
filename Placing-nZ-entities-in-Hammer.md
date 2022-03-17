@@ -28,3 +28,14 @@ In the window that opens, add the files.
 (nZombies' .fgd is located in: `gamemodes/nzombies/gamemode/nzombies.fgd`)
 
 ![example 2](https://i.imgur.com/06D4YgP.png)
+
+## Placing the nZ entities
+
+![example 3](https://i.imgur.com/5Mvjrsc.png)
+
+Choose one of these:
+* logic_points
+* logic_waves
+* logic_winlose
+* point_worldhint
+* point_zsmessage

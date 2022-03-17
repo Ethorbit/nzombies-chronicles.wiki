@@ -16,6 +16,8 @@
 
 [Advanced Map Scripts](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Map-Scripting-Advanced) _(Advanced)_
 
+[Placing nZ entities in Hammer](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Placing-nZ-entities-in-Hammer)
+
 [Uploading and Sharing](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Uploading-a-Config-to-the-Workshop)
 
 ### Basic Tools

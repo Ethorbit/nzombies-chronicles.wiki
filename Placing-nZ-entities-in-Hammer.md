@@ -19,3 +19,12 @@ The Zombie Survival's .fgd however, is here:
 https://github.com/JetBoom/zombiesurvival/blob/master/gamemodes/zombiesurvival/zombiesurvival.fgd
 
 ## Adding the files to Hammer
+Open Hammer and navigate to "Tools" > "Options...". 
+
+![example](https://i.imgur.com/hY1l22x.png)
+
+In the window that opens, add the files.
+
+(nZombies' .fgd is located in: `gamemodes/nzombies/gamemode/nzombies.fgd`)
+
+![example 2](https://i.imgur.com/06D4YgP.png)

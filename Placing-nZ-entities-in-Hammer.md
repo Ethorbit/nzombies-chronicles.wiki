@@ -28,9 +28,11 @@ In the window that opens, add the files.
 
 ![example 3](https://i.imgur.com/5Mvjrsc.png)
 
-Choose one of these:
+Choose one of these supported entities:
 * logic_points
 * logic_waves
 * logic_winlose
 * point_worldhint
 * point_zsmessage
+
+While NZ and ZS have more entities to choose from, they don't work correctly with nZombies yet.

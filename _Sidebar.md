@@ -8,9 +8,7 @@
 
 [Good Map Practices](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Good-Map-Practices)
 
-[Basic Navmesh Creation & Editing](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Basic-Navmesh-Editing)
-
-[Advanced Navmesh Editing](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Advanced-Navmesh-Editing)
+[Editing Navmeshes](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Editing-Navmeshes)
 
 [Creating a Map Script](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Map-Scripting) _(Advanced)_
 

@@ -11,21 +11,27 @@ The zombies in the gamemode use the same system, so i recommend reading the link
 
 ## Navmesh creation
 
-To create a navmesh you can press the generate navmesh button in the settings drop-down of the `F1 menu`. This will trigger an auto generation. The generation takes some time depending on map size and your PC specs, so be patient even if your gMod is not responding (It's a performance hungry operation). Once the generation is finished the map will be reloaded automatically. You can test if the generation was successful, by entering `nav_edit 1` in your console, if you see colored squares on the ground the generation was successful. Those colored squares a called Nav areas, and represent a walk-able space, that means the zombies can move everywhere those areas are present.
+[![Tutorial](https://i.imgur.com/O2u1WdL.jpg)](https://www.youtube.com/watch?v=4mFsG1O3tEQ)  
 
-The auto generated navmesh is enough to make the zombies move, but since its auto generated it will have some issues. Read the following sections to learn who to resolve those issues.
+To create a navmesh, you can press the "Generate Navmesh" button inside the settings drop-down of the `F1 menu`. 
+
+This will trigger an auto generation. The generation takes some time depending on map size and your PC specs, so be patient even if your game is not responding (It's a performance hungry operation). 
+
+Once the generation is finished, the map will be reloaded automatically. You can test if the generation was successful, by entering `nav_edit 1` in your console; if you see colored squares on the ground, the generation was successful. The colored squares are called "Nav areas" and represent a walk-able space that zombies can move inside.
+
+The auto generated navmesh is enough to make the zombies move, but since it's auto generated it will have some issues. Read the following sections or watch the video above to learn how to resolve those issues and create the best navigation for your maps.
 
 ## Navmesh Editing
 
 It's highly recommended to apply the information of the following sections to your navmesh, to lower the chance of zombies getting stuck.
 
-First of all make sure that `nav_edit` is set to `1` or you won't be able to see your changes.
+First of all: make sure that `nav_edit` is set to `1`, or you won't be able to see your changes.
 
 ### Blocked areas
 
-Sometimes the auto generation will generate areas under objects and therefore marks them as walk-able for bots even though they can't walk through the object. Once again you need to delete this areas and leave a clear space around those objects so bots can evade them. Most often you will see this at corners of rails.
+Sometimes the auto generation will generate areas under objects and therefore mark them as walk-able for bots even though they can't walk through the object. Once again you need to delete this areas and leave a clear space around those objects so bots can evade them. Most often you will see this at corners of rails.
 
-You will need to remove those areas by using the `nav_delete` command in console or by choosing the delete mode on the nav editor tool ([[Tool Page|Nav-Editor-Tool]])
+You will need to remove those areas by using the `nav_delete` command in console or by choosing the delete mode on the Nav Editor tool ([[Tool Page|Nav-Editor-Tool]])
 
 **Examples:**
 
@@ -39,7 +45,7 @@ Example 2 Poles:
 
 ### Unreachable areas
 
-There will be some areas on top of objects or walls that are not reachable by bots (and players), they should be removed by using `nav_delete` or the delete mode in the nav editor.
+There will be some areas on top of objects or walls that are not reachable by bots (and players), they should be removed by using `nav_delete` or the delete mode in the Nav Editor.
 
 **Examples:**
 

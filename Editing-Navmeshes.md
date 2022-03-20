@@ -1,6 +1,4 @@
-## Introduction
-
-**What is a navmesh and why do i need it?**
+## Navmeshes
 
 > A Navigation Mesh represents the "walk-able areas" of a map. This data is required by Bots [...] allowing them to "know" how to move around in the environment.
 Navigation Mesh data is stored in a NAV file corresponding to the map file (.bsp) for which it is used. For example, the nav mesh for cstrike\maps\de_dust.bsp is stored in cstrike\maps\de_dust.nav.

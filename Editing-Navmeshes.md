@@ -9,7 +9,7 @@ Source: https://developer.valvesoftware.com/wiki/Navigation_Meshes
 
 ### nZombies Full Navmesh Guide in 11 minutes:
 [![Tutorial](https://i.imgur.com/O2u1WdL.jpg)](https://www.youtube.com/watch?v=4mFsG1O3tEQ)  
-
+_____
 ## Navmesh creation
 
 To create a navmesh, you can press the "Generate Navmesh" button inside the settings drop-down of the `F1 menu`. 

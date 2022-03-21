@@ -1,12 +1,17 @@
 While playing with your friends using Steam's free P2P networking is possible, the poor machine that would be handling both Singleplayer and Multiplayer code as well as background tasks like Discord and Chrome would progressively struggle to keep up as the rounds get higher, causing everyone to lag immensely.
 
-Before proceeding, understand that there is no such thing as running nZombies "lag-free" (or any gamemode for that matter). Garry's Mod is very old, the engine it uses is even older and nZombies is resource intensive.
+Before proceeding, understand that there is no such thing as "running nZombies lag-free" (or any gamemode for that matter). Garry's Mod is very old, the engine it uses is even older and nZombies is resource intensive.
 
-However, unlike P2P or Singleplayer, a dedicated server focuses on only one thing: Hosting.
+However, unlike P2P or Singleplayer; a dedicated server focuses on only one thing: Hosting.
 
 ## Getting the addons 
 Here's a list of addons that you will very likely need, listed from important to least important:
+* [Gamemode (duh)](https://github.com/Ethorbit/nZombies-Chronicles)
+* [Content pack #1](https://steamcommunity.com/sharedfiles/filedetails/?id=675138912)
+* [Content pack #2](https://steamcommunity.com/workshop/filedetails/?id=777195612)
+* [TFA Base](https://steamcommunity.com/sharedfiles/filedetails/?id=415143062&searchtext=TFA+base)
 
+You can find NZC maps, weapons and more [here](https://github.com/Ethorbit/nZombies-Chronicles/releases)
 
 You'll want to save these to your computer using something like [Steam Workshop Downloader](), so that you can upload them to your server when it's set up.
 

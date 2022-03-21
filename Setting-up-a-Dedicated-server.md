@@ -26,7 +26,7 @@ Before continuing, you need to decide what's important to you. Do you want/need 
 
 ## Setting up a rented game server
 
-Here are some great providers that the official nZombies Chronicles servers have been hosted on in the past, with great performance:
+Here are some great providers that the official nZombies Chronicles servers have been hosted on in the past, all with great performance and support:
 * NFO Servers
 * Hexane Networks
 * HostHavoc

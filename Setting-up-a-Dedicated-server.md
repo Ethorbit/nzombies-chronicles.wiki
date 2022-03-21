@@ -14,7 +14,7 @@ Here's a list of addons that you will very likely need, listed from important to
 * [ULX](https://steamcommunity.com/sharedfiles/filedetails/?id=557962280&searchtext=ulx)
 * [Ulib](https://steamcommunity.com/workshop/filedetails/?id=557962238)
 
-You'll want to save these to your computer using something like [Steam Workshop Downloader](), so that you can upload them to your server when it's set up.
+You'll want to save these to your computer using something like [Steam Workshop Downloader](https://steamworkshopdownloader.io/), so that you can upload them to your server when it's set up.
 
 ## Game server or VPS/VDS?
 

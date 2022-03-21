@@ -18,7 +18,7 @@ Before continuing, you need to decide what's important to you. Do you want/need 
 
 * A game server is automatically set up and has a control panel web page you log into with all the basic stuff you need to control the server including things like Console, Command Line, FTP, MySQL, etc
 
-## Setting up nZombies on a rented game server
+## Setting up a rented game server
 
 Here are some great providers that the official nZombies Chronicles servers have been hosted on in the past, with great performance:
 * NFO Servers
@@ -27,6 +27,19 @@ Here are some great providers that the official nZombies Chronicles servers have
 
 If you're picking a different provider, make sure to find one that allows lower than 33 tickrate, you're gonna need it.
 
-## Setting up nZombies on a VPS/VDS
+## Setting up a VPS/VDS
 First, you need to know the difference between VPS and VDS, because although they seem pretty much identical, the performance potential can be very different.
+
+A VPS (Virtual Private Server) is usually cheaper than a VDS and "shared", meaning its CPU and RAM is shared with other customers. This can cause random lag spikes and can at times feel just like Singleplayer or P2P. This isn't the end of the world, a lot of the game servers do this too, but something you should consider.
+
+A VDS (Virtual Dedicated Server) is a virtual machine (just like a VPS), except its resources are allocated to ONLY you. With this, your only limitation is the hardware.
+
+### Picking a provider
+Garry's Mod only runs on one core, so a: 
+* 1 vCPU (with the highest ghz possible, 3 or more is fine)
+* 1500MB+ RAM 
+* 20GB+ HDD/SSD 
+* 1TB+ bandwidth 
+
+plan should be fine. However, you might want to do a little more than just run a server, like set up a FastDL, FTP, database or something else, in which case you'll want 2 vCPUs so that there is headroom for that.
 

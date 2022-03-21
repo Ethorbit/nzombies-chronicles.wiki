@@ -43,3 +43,8 @@ Garry's Mod only runs on one core, so a:
 
 plan should be fine. However, you might want to do a little more than just run a server, like set up a FastDL, FTP, database or something else, in which case you'll want 2 vCPUs so that there is headroom for that.
 
+Here are some example providers:
+* NFO Servers (used by the offical nZombies Chronicles)
+* OVH
+* Digital Ocean
+

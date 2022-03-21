@@ -81,3 +81,5 @@
 [Available Hooks](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Available-Hooks)
 
 [Map Script Reference & Snippets](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Map-Script-Reference-Snippets)
+
+[Setting up a server](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Setting-up-a-server)

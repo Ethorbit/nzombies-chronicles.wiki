@@ -7,11 +7,12 @@ However, unlike P2P or Singleplayer; a dedicated server focuses on only one thin
 ## Getting the addons 
 Here's a list of addons that you will very likely need, listed from important to least important:
 * [Gamemode (duh)](https://github.com/Ethorbit/nZombies-Chronicles)
+* [NZC maps, weapons and more](https://github.com/Ethorbit/nZombies-Chronicles/releases)
 * [Content pack #1](https://steamcommunity.com/sharedfiles/filedetails/?id=675138912)
 * [Content pack #2](https://steamcommunity.com/workshop/filedetails/?id=777195612)
 * [TFA Base](https://steamcommunity.com/sharedfiles/filedetails/?id=415143062&searchtext=TFA+base)
-
-You can find NZC maps, weapons and more [here](https://github.com/Ethorbit/nZombies-Chronicles/releases)
+* [ULX](https://steamcommunity.com/sharedfiles/filedetails/?id=557962280&searchtext=ulx)
+* [Ulib](https://steamcommunity.com/workshop/filedetails/?id=557962238)
 
 You'll want to save these to your computer using something like [Steam Workshop Downloader](), so that you can upload them to your server when it's set up.
 

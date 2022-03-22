@@ -81,10 +81,10 @@ There are 2 ways your server can handle downloads.
 It is recommended you use Workshop DL for the addons that have been around for a while and Fast DL for new addons or ones that you own that may go against [Gmod's strict rules](https://wiki.facepunch.com/gmod/Steam_Workshop_Rules).
 
 
-### Adding content with Workshop DL
+## Adding content with Workshop DL
 This section is not finished yet. Check back later.
 
-### Adding content with Fast DL
+## Adding content with Fast DL
 This section is not finished yet. Check back later.
 
 

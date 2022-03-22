@@ -63,9 +63,7 @@ ____
 There are 2 ways your server can handle downloads.
 
 * [Workshop DL](https://wiki.facepunch.com/gmod/Workshop_for_Dedicated_Servers)
-Workshop DL uses the Steam Workshop and Steam servers scattered around the globe to serve the content to players. 
 * Fast DL
-Fast DL uses a web server under your control to serve (compressed) content to players.
 
 ### The pros/cons of Workshop DL 
 * It's simple to set up, you just need to copy paste workshop IDs into a lua file

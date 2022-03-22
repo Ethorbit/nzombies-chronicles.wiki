@@ -42,7 +42,7 @@ A VPS (Virtual Private Server) is usually cheaper than a VDS and "shared", meani
 
 A VDS (Virtual Dedicated Server) is a virtual machine (just like a VPS), except its resources are allocated to ONLY you. With this, your only limitation is the hardware.
 
-### Picking a provider
+### Picking a provider with good hardware
 Garry's Mod only runs on one core, so a: 
 * 1 vCPU (with the highest gigahertz possible, 3ghz or more is fine)
 * 1500MB+ RAM 

@@ -45,7 +45,7 @@ Garry's Mod only runs on one core, so a:
 * 1 vCPU (with the highest gigahertz possible, 3 or more is fine)
 * 1500MB+ RAM 
 * 20GB+ HDD/SSD 
-* 1TB+ bandwidth 
+* 1TB+ bandwidth or unmetered 100 MB/s+
 
 plan should be fine. However, you might want to do a little more than just run a server, like set up a FastDL, FTP, database or something else, in which case you'll want 2 vCPUs and extra bandwidth (4TB+) so that there is headroom for that.
 

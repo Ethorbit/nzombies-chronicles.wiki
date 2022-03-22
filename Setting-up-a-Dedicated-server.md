@@ -77,7 +77,7 @@ There are 2 ways your server can handle downloads:
 * Files are compressed which can cut download size in half or more
 * You have complete control over the files' existence, since they are hosted on your own web server
 * You actually need a web server for this (Most game servers come with Fast DL)
-* You have to compress each file individually as .bz2, files that aren't bz2 will not download. There are tools to automate this and game servers usually come with their own.
+* You have to compress each file individually as .bz2, files that aren't bz2 will not download. There are [tools to automate this](https://github.com/Ethorbit/FastDL-Generator) and game servers usually come with their own.
 * Filenames with squiggly lines (~) will not download.
 
 It is recommended you use Workshop DL for the addons that have been around for a while and Fast DL for new addons or ones that you own that may go against [Gmod's strict Workshop rules](https://wiki.facepunch.com/gmod/Steam_Workshop_Rules).

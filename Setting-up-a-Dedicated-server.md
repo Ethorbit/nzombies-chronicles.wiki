@@ -56,5 +56,5 @@ Here are some example providers:
 
 This section is not finished yet. Check back later.
 
-### Optimizing your server
+## Optimizing your server
 This section is not finished yet. Check back later.

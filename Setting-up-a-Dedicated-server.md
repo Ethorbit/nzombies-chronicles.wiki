@@ -6,7 +6,7 @@ Before proceeding, understand that there is no such thing as "running nZombies l
 
 However, unlike P2P or Singleplayer; a dedicated server focuses its resources on only one thing: Running the server.
 
-## Getting the addons 
+# Getting the addons 
 Here's a list of addons that you will very likely need, listed from important to least important:
 * [Gamemode (duh)](https://github.com/Ethorbit/nZombies-Chronicles)
 * [NZC maps, weapons and more](https://github.com/Ethorbit/nZombies-Chronicles/releases)
@@ -18,6 +18,7 @@ Here's a list of addons that you will very likely need, listed from important to
 
 You'll want to save these to your computer using something like [Steam Workshop Downloader](https://steamworkshopdownloader.io/), so that you can upload them to your server when it's set up.
 
+# Setting up a server
 ## Game server or VPS/VDS?
 
 Before continuing, you need to decide what's important to you. Do you want/need full control of the machine that the server runs on? Or do you want a server that is quick to deploy and "just works"?
@@ -26,7 +27,7 @@ Before continuing, you need to decide what's important to you. Do you want/need 
 
 * A game server is automatically set up and has a control panel web page you log into with all the basic stuff you need to control the server including things like Console, Command Line, FTP, MySQL, etc
 
-## Setting up a rented game server
+## Option A: Setting up a rented game server
 
 Here are some great providers that the official nZombies Chronicles servers have been hosted on in the past, all with great performance and support:
 * NFO Servers
@@ -35,7 +36,7 @@ Here are some great providers that the official nZombies Chronicles servers have
 
 If you're picking a different provider, make sure to find one that allows 33 or lower tickrate.
 
-## Setting up a VPS/VDS
+## Option B: Setting up a VPS/VDS
 First, you need to know the difference between VPS and VDS, because although they seem pretty much identical, the performance potential can be very different.
 
 A VPS (Virtual Private Server) is usually cheaper than a VDS and "shared", meaning its CPU and RAM is shared with other customers. This can cause random lag spikes and can at times feel just like Singleplayer or P2P. This isn't the end of the world, a lot of the game servers do this too, but something you should consider.
@@ -57,6 +58,36 @@ Here are some example providers:
 * Digital Ocean
 
 This section is not finished yet. Check back later.
+____
+# Setting up downloads
+There are 2 ways your server can handle downloads.
 
-## Optimizing your server
+* [Workshop DL](https://wiki.facepunch.com/gmod/Workshop_for_Dedicated_Servers)
+Workshop DL uses the Steam Workshop and Steam servers scattered around the globe to serve the content to players. 
+* Fast DL
+Fast DL uses a web server under your control to serve (compressed) content to players.
+
+### The pros/cons of Workshop DL 
+* It's simple to set up, you just need to copy paste workshop IDs into a lua file
+* Clients that cap their Steam download speed will also have their the Workshop DL speeds capped
+* Addons can easily get taken down through abusive reports (This has happened to Official Chronicles by angry weapon porters who think they own the copyrights to COD assets)
+
+### The pros/cons of Fast DL
+* Files are compressed which can cut download size in half or more
+* You have complete control over the files' existence, since they are hosted on your own web server
+* You actually need a web server for this (Most game servers come with Fast DL)
+* You have to compress each file individually as .bz2, files that aren't bz2 will not download. There are tools to automate this and game servers usually come with their own.
+* Filenames with squiggly lines (~) will not download.
+
+<br></br>
+It is recommended you use Workshop DL for the addons that have been around for a while and Fast DL for new addons or ones that you own that may go against Gmod's strict rules.
+
+## Adding content with Workshop DL
+This section is not finished yet. Check back later.
+
+## Adding content with Fast DL
+This section is not finished yet. Check back later.
+
+
+# Optimizing your server
 This section is not finished yet. Check back later.

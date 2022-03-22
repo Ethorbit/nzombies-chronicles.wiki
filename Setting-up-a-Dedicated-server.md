@@ -60,7 +60,9 @@ Here are some example providers:
 This section is not finished yet. Check back later.
 ____
 # Setting up downloads
-There are 2 ways your server can handle downloads.
+Downloads are not automatic and must be set up to prevent people from missing content.
+
+There are 2 ways your server can handle downloads:
 
 * [Workshop DL](https://wiki.facepunch.com/gmod/Workshop_for_Dedicated_Servers)
 * Fast DL
@@ -78,7 +80,7 @@ There are 2 ways your server can handle downloads.
 * You have to compress each file individually as .bz2, files that aren't bz2 will not download. There are tools to automate this and game servers usually come with their own.
 * Filenames with squiggly lines (~) will not download.
 
-It is recommended you use Workshop DL for the addons that have been around for a while and Fast DL for new addons or ones that you own that may go against [Gmod's strict rules](https://wiki.facepunch.com/gmod/Steam_Workshop_Rules).
+It is recommended you use Workshop DL for the addons that have been around for a while and Fast DL for new addons or ones that you own that may go against [Gmod's strict Workshop rules](https://wiki.facepunch.com/gmod/Steam_Workshop_Rules).
 
 
 ## Adding content with Workshop DL
@@ -87,6 +89,6 @@ This section is not finished yet. Check back later.
 ## Adding content with Fast DL
 This section is not finished yet. Check back later.
 
-
+____
 # Optimizing your server
 This section is not finished yet. Check back later.

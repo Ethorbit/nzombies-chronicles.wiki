@@ -19,7 +19,7 @@ Here's a list of addons that you will very likely need, listed from important to
 You'll want to save these to your computer using something like [Steam Workshop Downloader](https://steamworkshopdownloader.io/), so that you can upload them to your server when it's set up.
 
 # Setting up a server
-## Game server or VPS/VDS?
+### Game server or VPS/VDS?
 
 Before continuing, you need to decide what's important to you. Do you want/need full control of the machine that the server runs on? Or do you want a server that is quick to deploy and "just works"?
 

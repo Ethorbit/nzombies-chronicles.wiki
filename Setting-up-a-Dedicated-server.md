@@ -4,7 +4,7 @@ While playing with your friends using Steam's free P2P networking is possible, t
 
 Before proceeding, understand that there is no such thing as "running nZombies lag-free" (or any gamemode for that matter). Garry's Mod is very old, the engine it uses is even older and nZombies is resource intensive.
 
-However, unlike P2P or Singleplayer; a dedicated server focuses on only one thing: Hosting.
+However, unlike P2P or Singleplayer; a dedicated server focuses its resources on only one thing: Running the server.
 
 ## Getting the addons 
 Here's a list of addons that you will very likely need, listed from important to least important:

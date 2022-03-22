@@ -33,7 +33,7 @@ Here are some great providers that the official nZombies Chronicles servers have
 * Hexane Networks
 * HostHavoc
 
-If you're picking a different provider, make sure to find one that allows lower than 33 tickrate, you're gonna need it.
+If you're picking a different provider, make sure to find one that allows 33 or lower tickrate.
 
 ## Setting up a VPS/VDS
 First, you need to know the difference between VPS and VDS, because although they seem pretty much identical, the performance potential can be very different.

@@ -42,7 +42,7 @@ A VDS (Virtual Dedicated Server) is a virtual machine (just like a VPS), except 
 
 ### Picking a provider
 Garry's Mod only runs on one core, so a: 
-* 1 vCPU (with the highest gigahertz possible, 3 or more is fine)
+* 1 vCPU (with the highest gigahertz possible, 3ghz or more is fine)
 * 1500MB+ RAM 
 * 20GB+ HDD/SSD 
 * 1TB+ bandwidth or unmetered 100 MB/s+

@@ -69,6 +69,7 @@ There are 2 ways your server can handle downloads.
 * It's simple to set up, you just need to copy paste workshop IDs into a lua file
 * Clients that cap their Steam download speed will also have their the Workshop DL speeds capped
 * Addons can easily get taken down through abusive reports (This has happened to Official Chronicles by angry weapon porters who think they own the copyrights to COD assets)
+* Files are not compressed, download times can be long
 
 ### The pros/cons of Fast DL
 * Files are compressed which can cut download size in half or more

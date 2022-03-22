@@ -1,4 +1,4 @@
-While playing with your friends using Steam's free P2P networking is possible, the poor machine that would be handling both Singleplayer and Multiplayer code as well as background tasks like Discord and Chrome would progressively struggle to keep up as the rounds get higher, causing everyone to lag immensely.
+While playing with your friends using Steam's free P2P networking is possible, the poor machine that would be handling both Singleplayer and Multiplayer code as well as background tasks like Windows Defender, Steam, Discord, etc would progressively struggle to keep up as the rounds get higher, causing everyone to lag immensely.
 
 Before proceeding, understand that there is no such thing as "running nZombies lag-free" (or any gamemode for that matter). Garry's Mod is very old, the engine it uses is even older and nZombies is resource intensive.
 
@@ -54,3 +54,7 @@ Here are some example providers:
 * OVH
 * Digital Ocean
 
+This section is not finished yet. Check back later.
+
+### Optimizing your server
+This section is not finished yet. Check back later.

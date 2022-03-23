@@ -63,7 +63,7 @@ This section is not finished yet. Check back later.
 ### Installing and setting up SRCDS
 This section is not finished yet. Check back later.
 
-### Auto starting the SRCDS servers
+### Auto starting the SRCDS server
 This section is not finished yet. Check back later.
 
 ### Setting up SFTP for easy remote file access

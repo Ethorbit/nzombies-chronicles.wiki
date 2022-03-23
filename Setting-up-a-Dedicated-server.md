@@ -27,6 +27,8 @@ Before continuing, you need to decide what's important to you. Do you want/need 
 
 * A game server is automatically set up and has a control panel web page you log into with all the basic stuff you need to control the server including things like Console, Command Line, FTP, MySQL, etc
 
+Sometimes a VPS provider will offer "premium VPS" or "dedicated VPS" which you can consider to be a VDS. If you're not sure, ask your provider whether the virtual cores are shared with other customers or not.
+
 ## Option A: Setting up a rented game server
 
 Here are some great providers that the official nZombies Chronicles servers have been hosted on in the past, all with great performance and support:

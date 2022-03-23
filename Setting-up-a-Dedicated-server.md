@@ -27,8 +27,6 @@ Before continuing, you need to decide what's important to you. Do you want/need 
 
 * A game server is automatically set up and has a control panel web page you log into with all the basic stuff you need to control the server including things like Console, Command Line, FTP, MySQL, etc
 
-Sometimes a VPS provider will offer "premium VPS" or "dedicated VPS" which you can consider to be a VDS. If you're not sure, ask your provider whether the virtual cores are shared with other customers or not.
-
 ## Option A: Setting up a rented game server
 
 Here are some great providers that the official nZombies Chronicles servers have been hosted on in the past, all with great performance and support:
@@ -44,6 +42,8 @@ First, you need to know the difference between VPS and VDS, because although the
 A VPS (Virtual Private Server) is usually cheaper than a VDS and "shared", meaning its CPU and RAM is shared with other customers. This can cause random lag spikes and can at times feel just like Singleplayer or P2P. This isn't the end of the world, a lot of the game servers do this too, but something you should consider.
 
 A VDS (Virtual Dedicated Server) is a virtual machine (just like a VPS), except its resources are allocated to ONLY you. With this, your only limitation is the hardware.
+
+Sometimes a VPS provider will offer "premium VPS" or "dedicated VPS" which you can consider to be a VDS. If you're not sure, ask your provider whether the virtual cores are shared with other customers or not.
 
 ### Picking a provider with good hardware
 Garry's Mod only runs on one core, so a: 

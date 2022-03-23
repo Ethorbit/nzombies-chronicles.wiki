@@ -57,6 +57,19 @@ Here are some example providers:
 * OVH
 * Digital Ocean
 
+### Setting up a Firewall
+This section is not finished yet. Check back later.
+
+### Installing and setting up SRCDS
+This section is not finished yet. Check back later.
+
+### Auto starting the SRCDS servers
+This section is not finished yet. Check back later.
+
+### Setting up SFTP for easy remote file access
+This section is not finished yet. Check back later.
+
+### Setting up a basic game panel
 This section is not finished yet. Check back later.
 ____
 # Setting up downloads

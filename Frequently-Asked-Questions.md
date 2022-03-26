@@ -8,6 +8,11 @@
 _While there is technically code for stuff like FAS:2, support for those bases ended a long time ago and therefore you should avoid using them and **just stick with TFA**._
 
 ***
+**Q:** Why is the damage less effective for Chronicles versus the other nZombies modes?
+
+**A:** The base health was set to double to match COD (75 -> 150), which means NZ classic weapons deal only 50% of damage.
+
+***
 **Q:** Why are my fonts placeholders?
 
 **A:** You are not on Windows so you need to manually install fonts. (For example on Arch Linux and Fedora you'd copy the .ttf files from the gamemode's resource/fonts directory to: `/usr/share/fonts/nzombies`). 

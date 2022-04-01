@@ -37,6 +37,10 @@ end
 
 db:connect()
 -------------------------------------
+-- We need to create our MySQL tables for storing the data
+
+
+-------------------------------------
 -- Now we will start saving NZC data
 
 -- Save map data:

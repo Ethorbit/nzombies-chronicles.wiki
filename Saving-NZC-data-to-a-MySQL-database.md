@@ -47,6 +47,14 @@ db:connect()
 hook.Add("nzSQL.MapUpdated", "MySQLPlugin_SavingNZCMapData", function(map_data) 
     if !dbConnected then return end
 end)
+
+-------------------------------------
+-- Lastly, we need to add Load hooks so NZC will load from YOUR database instead of SQLite.
+
+-- Get a map's data:
+hook.Add("nzSQL.GetMapData", "MySQLPlugin_GetMapDataFromName", function(map_name)
+
+end)
 ```
 
 Restart and check the server console for related errors.

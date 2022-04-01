@@ -1,6 +1,6 @@
 Chronicles already saves data for things like Maps, Record System, Logs and more to the SQLite database (sv.db)
 
-However, you may want to save all this data to a MySQL database instead if you have multiple servers or want to display it on a website. Thanks to NZC's SQL hooks, this is pretty easy with the only downside being the Load hooks must return a table with specific variable names.
+However, you may want to save all this data to a MySQL database instead if you have multiple servers or want to display it on a website. Thanks to NZC's SQL getter and setter hooks, this is pretty easy but messy.
 
 
 First, [install mysqloo](https://github.com/FredyH/MySQLOO) if you haven't already.

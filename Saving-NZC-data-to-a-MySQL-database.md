@@ -11,9 +11,12 @@ Create an addon structure:
        * lua/ 
           * autorun/
              * server/
-                * nz-mysql-saver.lua
+                * nzc-mysql.lua
+                * nzc-mysql-tables.lua
+                * nzc-save-to-mysql-tables.lua
+                * nzc-load-from-mysql-tables.lua
 
-Inside nz-mysql-saver.lua:
+Inside nzc-mysql.lua:
 ```lua
 require("mysqloo")
 
@@ -23,11 +26,12 @@ local dbPass = "password"
 local dbName = "database_name"
 local dbPort = 3306
 
-local dbConnected = false
-local db = mysqloo.connect(dbHost, dbUser, dbPass, dbName, dbPort)
+NZC_MySQL = NZC_MySQL or {}
+NZC_MySQL.DBConnected = false
+NZC_MySQL.DB = mysqloo.connect(dbHost, dbUser, dbPass, dbName, dbPort)
 
 function db:onConnected()
-    dbConnected = true
+    NZC_MySQL.DBConnected = true
     print("Your nZombies MySQL plugin successfully connected to the database.")
 end 
 
@@ -36,21 +40,23 @@ function db:onConnectionFailed(err)
 end 
 
 db:connect()
--------------------------------------
--- We need to create our MySQL tables for storing the data
+```
 
+Inside nzc-mysql-tables.lua:
+```lua
 
--------------------------------------
--- Now we will start saving NZC data
+```
 
+Inside nzc-save-to-mysql-tables.lua:
+```lua
 -- Save map data:
 hook.Add("nzSQL.MapUpdated", "MySQLPlugin_SavingNZCMapData", function(map_data) 
-    if !dbConnected then return end
-end)
+    if !NZC_MySQL.DBConnected then return end
+end) 
+```
 
--------------------------------------
--- Lastly, we need to add Load hooks so NZC will load from YOUR database instead of SQLite.
-
+Inside nzc-load-from-mysql-tables.lua:
+```lua
 -- Get a map's data:
 hook.Add("nzSQL.GetMapData", "MySQLPlugin_GetMapDataFromName", function(map_name)
 

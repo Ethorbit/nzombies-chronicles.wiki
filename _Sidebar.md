@@ -83,5 +83,3 @@
 [Map Script Reference & Snippets](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Map-Script-Reference-Snippets)
 
 [Setting up a Dedicated server](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Setting-up-a-Dedicated-server)
-
-[Saving NZC data to a MySQL database](https://github.com/Ethorbit/nZombies-Chronicles/wiki/Saving-NZC-data-to-a-MySQL-database)
